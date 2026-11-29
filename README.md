@@ -25,7 +25,7 @@
 | [`Duzce-Universitesi-Mevzuat-LLM`](https://github.com/Sthonem/Duzce-Universitesi-Mevzuat-LLM) | Landing page for [`arXiv:2601.16219`](https://arxiv.org/abs/2601.16219): offline response-based distillation of `Qwen-2.5-7B`. | PyTorch · Unsloth · QLoRA |
 | [`historai`](https://github.com/Sthonem/historai) | Multi-agent alternate-history simulator streaming parallel LLM actors over SSE. | FastAPI · Next.js · Groq · Gemini |
 
-More public work: [`banking-ai-platform`](https://github.com/Sthonem/banking-ai-platform) · [`sentinel-tracker`](https://github.com/Sthonem/sentinel-tracker) · [`Territory_Capture-Alphazero`](https://github.com/Sthonem/Territory_Capture-Alphazero) · [`Erasmus-Buddy-PG`](https://github.com/Sthonem/Erasmus-Buddy-PG) ([Live Demo](https://erasmus-buddy-pg.vercel.app))
+More public work: [`AntennaLab`](https://github.com/Sthonem/AntennaLab) ([Live Demo](https://antennalab.onrender.com)) · [`banking-ai-platform`](https://github.com/Sthonem/banking-ai-platform) · [`sentinel-tracker`](https://github.com/Sthonem/sentinel-tracker) · [`Territory_Capture-Alphazero`](https://github.com/Sthonem/Territory_Capture-Alphazero) · [`Erasmus-Buddy-PG`](https://github.com/Sthonem/Erasmus-Buddy-PG) ([Live Demo](https://erasmus-buddy-pg.vercel.app))
 
 ---
 
