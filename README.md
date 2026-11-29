@@ -8,9 +8,9 @@
 
 ### Currently
 
-- **AI Solutions Engineer @ Tam Hangers** *(Sep 2026 – Present; preceded by Jul–Aug 2026 IT internship)*: Building Claude-based AI workflows, cross-system financial audit & Letter of Credit (L/C) automations spanning SAP, SharePoint, and Outlook, executive operational analytics dashboards, and internal PDF/document & Zebra label print pipelines.
+- **AI Solutions Engineer @ Tam Hangers** *(Sep 2026 – Present)*: Building Claude-based AI workflows, cross-system financial audit & Letter of Credit (L/C) automations spanning SAP, SharePoint, and Outlook, executive operational analytics dashboards, and internal PDF/document & Zebra label print pipelines.
 - **Research ([arXiv:2601.16219](https://arxiv.org/abs/2601.16219))**: Low-resource offline response-based LLM knowledge distillation (`Qwen-2.5-7B`, Unsloth 4-bit QLoRA — reduced VRAM from 40+ GB to 16 GB, achieving 96.7% accuracy from 500 context-grounded examples).
-- **Background**: B.Sc. Computer Engineering, Düzce University (Sep 2026, GPA 3.17/4.00, 267 ECTS) · Erasmus+ Exchange at Gdańsk University of Technology (WETI) · Former Full-Stack Developer Intern at Proceedit Trading (Barcelona, remote).
+- **Background**: B.Sc. Computer Engineering, Düzce University (Jun 2026, GPA 3.17/4.00, completed 4-year curriculum in 3.5 years) · Erasmus+ Exchange at Gdańsk University of Technology (WETI) · Former Full-Stack Developer Intern at Proceedit Trading (Barcelona, remote).
 
 ---
 
